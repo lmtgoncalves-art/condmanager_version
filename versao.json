@@ -1,11 +1,18 @@
 {
-  "versao": "1.8.22",
-  "data": "2026-11-12",
+  "versao": "1.8.23",
+  "data": "2026-11-14",
   "novidades": [
-    "O aviso de versão nova mostra todas as versões publicadas depois da sua, cada uma com as novidades (as 5 mais recentes abertas, as outras em «Ver mais»)."
+    "O 👁 (mostrar a palavra-passe) passa a estar em todas as caixas de palavra-passe: autorizações, desbloquear transitados, restaurar, utilizadores e primeiro acesso."
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "1.8.22",
+      "data": "2026-11-12",
+      "novidades": [
+        "O aviso de versão nova mostra todas as versões publicadas depois da sua, cada uma com as novidades (as 5 mais recentes abertas, as outras em «Ver mais»)."
+      ]
+    },
     {
       "versao": "1.8.21",
       "data": "2026-11-12",
