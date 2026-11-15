@@ -1,11 +1,19 @@
 {
-  "versao": "1.8.23",
-  "data": "2026-11-14",
+  "versao": "1.8.24",
+  "data": "2026-11-15",
   "novidades": [
-    "O 👁 (mostrar a palavra-passe) passa a estar em todas as caixas de palavra-passe: autorizações, desbloquear transitados, restaurar, utilizadores e primeiro acesso."
+    "Cópias de segurança: hora exata (horas e minutos), guardar 5, 10, 15, 30 ou 60 dias e o cartão reorganizado.",
+    "A cópia é testada primeiro no próprio equipamento e só depois passada para a pen; se a automática falhar nessa passagem, tenta outra vez passados 2 minutos."
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "1.8.23",
+      "data": "2026-11-14",
+      "novidades": [
+        "O 👁 (mostrar a palavra-passe) passa a estar em todas as caixas de palavra-passe: autorizações, desbloquear transitados, restaurar, utilizadores e primeiro acesso."
+      ]
+    },
     {
       "versao": "1.8.22",
       "data": "2026-11-12",
