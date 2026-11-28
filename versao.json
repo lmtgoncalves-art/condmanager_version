@@ -1,11 +1,18 @@
 {
-  "versao": "26.11.3",
+  "versao": "26.11.4",
   "data": "2026-11-28",
   "novidades": [
-    "Depois de uma atualização, o browser passa a mostrar logo os ecrãs da versão nova (antes podia continuar com os antigos até 24 horas sem Ctrl+F5)."
+    "Manual do Administrador da aplicação: exemplo de como desdobrar um recibo em dois (4º Trimestre e FCR) para acertar a numeração com o Excel. A aplicação não muda."
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.11.3",
+      "data": "2026-11-28",
+      "novidades": [
+        "Depois de uma atualização, o browser passa a mostrar logo os ecrãs da versão nova (antes podia continuar com os antigos até 24 horas sem Ctrl+F5)."
+      ]
+    },
     {
       "versao": "26.11.2",
       "data": "2026-11-28",
