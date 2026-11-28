@@ -1,11 +1,19 @@
 {
-  "versao": "26.11.4",
+  "versao": "26.11.5",
   "data": "2026-11-28",
   "novidades": [
-    "Manual do Administrador da aplicação: exemplo de como desdobrar um recibo em dois (4º Trimestre e FCR) para acertar a numeração com o Excel. A aplicação não muda."
+    "A minha conta › Filtros das listas: escolher se os filtros são limpos ao sair da aplicação (por omissão, sim) e ao mudar de separador.",
+    "Recibos: a lista mostra a data do recibo e a data do recebimento (a laranja quando são diferentes)."
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.11.4",
+      "data": "2026-11-28",
+      "novidades": [
+        "Manual do Administrador da aplicação: exemplo de como desdobrar um recibo em dois (4º Trimestre e FCR) para acertar a numeração com o Excel. A aplicação não muda."
+      ]
+    },
     {
       "versao": "26.11.3",
       "data": "2026-11-28",
