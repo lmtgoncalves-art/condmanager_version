@@ -1,12 +1,28 @@
 {
-  "versao": "1.8.24",
-  "data": "2026-11-15",
+  "versao": "26.11.2",
+  "data": "2026-11-28",
   "novidades": [
-    "Cópias de segurança: hora exata (horas e minutos), guardar 5, 10, 15, 30 ou 60 dias e o cartão reorganizado.",
-    "A cópia é testada primeiro no próprio equipamento e só depois passada para a pen; se a automática falhar nessa passagem, tenta outra vez passados 2 minutos."
+    "Anular, reaproveitar, eliminar e renumerar recibos, forçar a anulação de uma importação e desbloquear transitados passam a ser só do Administrador da aplicação (com a sua palavra-passe); aos outros aparece um aviso para o contactar.",
+    "Quotas: \"Corrigir dados da migração\" no ano importado do Excel, para valores que já vinham errados da folha (só o Administrador da aplicação; cada alteração fica no Registo).",
+    "Novo Manual do Administrador da aplicação, também na Ajuda (separador próprio, só para ele)."
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.11.1",
+      "data": "2026-11-28",
+      "novidades": [
+        "A numeração das versões passa a ano.mês.versão (26.11.1 = 1.ª versão de novembro de 2026). Sem alterações na aplicação."
+      ]
+    },
+    {
+      "versao": "1.8.24",
+      "data": "2026-11-15",
+      "novidades": [
+        "Cópias de segurança: hora exata (horas e minutos), guardar 5, 10, 15, 30 ou 60 dias e o cartão reorganizado.",
+        "A cópia é testada primeiro no próprio equipamento e só depois passada para a pen; se a automática falhar nessa passagem, tenta outra vez passados 2 minutos."
+      ]
+    },
     {
       "versao": "1.8.23",
       "data": "2026-11-14",
