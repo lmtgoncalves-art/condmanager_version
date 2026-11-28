@@ -1,13 +1,20 @@
 {
-  "versao": "26.11.2",
+  "versao": "26.11.3",
   "data": "2026-11-28",
   "novidades": [
-    "Anular, reaproveitar, eliminar e renumerar recibos, forçar a anulação de uma importação e desbloquear transitados passam a ser só do Administrador da aplicação (com a sua palavra-passe); aos outros aparece um aviso para o contactar.",
-    "Quotas: \"Corrigir dados da migração\" no ano importado do Excel, para valores que já vinham errados da folha (só o Administrador da aplicação; cada alteração fica no Registo).",
-    "Novo Manual do Administrador da aplicação, também na Ajuda (separador próprio, só para ele)."
+    "Depois de uma atualização, o browser passa a mostrar logo os ecrãs da versão nova (antes podia continuar com os antigos até 24 horas sem Ctrl+F5)."
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.11.2",
+      "data": "2026-11-28",
+      "novidades": [
+        "Anular, reaproveitar, eliminar e renumerar recibos, forçar a anulação de uma importação e desbloquear transitados passam a ser só do Administrador da aplicação (com a sua palavra-passe); aos outros aparece um aviso para o contactar.",
+        "Quotas: \"Corrigir dados da migração\" no ano importado do Excel, para valores que já vinham errados da folha (só o Administrador da aplicação; cada alteração fica no Registo).",
+        "Novo Manual do Administrador da aplicação, também na Ajuda (separador próprio, só para ele)."
+      ]
+    },
     {
       "versao": "26.11.1",
       "data": "2026-11-28",
