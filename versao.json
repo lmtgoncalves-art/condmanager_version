@@ -1,13 +1,23 @@
 {
-  "versao": "26.11.7",
+  "versao": "26.11.8",
   "data": "2026-11-29",
   "novidades": [
-    "Ajuda: novo separador \"Exemplos\", por tema, que abre a situação já no exemplo; os manuais em PDF têm a página \"Índice de exemplos\".",
-    "A Ajuda é igual para todos: o que só o Administrador da aplicação faz aparece com 🔒 e a nota para o contactar.",
-    "Novo Geral › Pedidos ao Administrador da aplicação: o pedido é feito na janela 🔒 ou na Ajuda; o Administrador da aplicação vê os pendentes ao entrar e quem pediu recebe a resposta numa janela."
+    "Centro de Comando: o Administrador da aplicação passa a ver a aplicação com outro aspeto — barra dos condomínios, menu à esquerda e Consola do Administrador (pedidos, estado da aplicação, ferramentas só dele e atividade recente).",
+    "\"Procurar ou executar\" (Ctrl K) com as ações do Administrador da aplicação.",
+    "Os outros utilizadores não veem diferença."
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.11.7",
+      "data": "2026-11-29",
+      "novidades": [
+        "Ajuda: novo separador \"Exemplos\", por tema, que abre a situação já no exemplo; os manuais em PDF têm a página \"Índice de exemplos\".",
+        "A Ajuda é igual para todos: o que só o Administrador da aplicação faz aparece com 🔒 e a nota para o contactar.",
+        "Novo Geral › Pedidos ao Administrador da aplicação: o pedido é feito na janela 🔒 ou na Ajuda; o Administrador da aplicação vê os pendentes ao entrar e quem pediu recebe a resposta numa janela."
+      ],
+      "obrigatoria": false
+    },
     {
       "versao": "26.11.6",
       "data": "2026-11-29",
