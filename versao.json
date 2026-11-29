@@ -1,13 +1,22 @@
 {
-  "versao": "26.11.8",
+  "versao": "26.11.10",
   "data": "2026-11-29",
   "novidades": [
-    "Centro de Comando: o Administrador da aplicação passa a ver a aplicação com outro aspeto — barra dos condomínios, menu à esquerda e Consola do Administrador (pedidos, estado da aplicação, ferramentas só dele e atividade recente).",
-    "\"Procurar ou executar\" (Ctrl K) com as ações do Administrador da aplicação.",
+    "Centro de Comando também no telemóvel: o Administrador da aplicação tem a faixa dos condomínios, a caixa ♛ no menu e a Consola do Administrador em ecrã inteiro.",
     "Os outros utilizadores não veem diferença."
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.11.8",
+      "data": "2026-11-29",
+      "novidades": [
+        "Centro de Comando: o Administrador da aplicação passa a ver a aplicação com outro aspeto — barra dos condomínios, menu à esquerda e Consola do Administrador (pedidos, estado da aplicação, ferramentas só dele e atividade recente).",
+        "\"Procurar ou executar\" (Ctrl K) com as ações do Administrador da aplicação.",
+        "Os outros utilizadores não veem diferença."
+      ],
+      "obrigatoria": false
+    },
     {
       "versao": "26.11.7",
       "data": "2026-11-29",
