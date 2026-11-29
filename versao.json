@@ -1,12 +1,22 @@
 {
-  "versao": "26.11.11",
+  "versao": "26.11.12",
   "data": "2026-11-29",
   "novidades": [
-    "Centro de Comando do Administrador da aplicação: os botões dos condomínios mostram a foto de cada condomínio, em cima fica o ícone do CondManager e em baixo o nome do utilizador.",
+    "Centro de Comando (PC): o menu da esquerda fica recolhido e abre ao passar o rato.",
+    "Os condomínios passam para a Consola do Administrador, cada um com os seus alertas (os avisos da Tesouraria).",
     "Os outros utilizadores não veem diferença."
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.11.11",
+      "data": "2026-11-29",
+      "novidades": [
+        "Centro de Comando do Administrador da aplicação: os botões dos condomínios mostram a foto de cada condomínio, em cima fica o ícone do CondManager e em baixo o nome do utilizador.",
+        "Os outros utilizadores não veem diferença."
+      ],
+      "obrigatoria": false
+    },
     {
       "versao": "26.11.10",
       "data": "2026-11-29",
