@@ -1,13 +1,21 @@
 {
-  "versao": "26.11.12",
+  "versao": "26.11.13",
   "data": "2026-11-29",
   "novidades": [
-    "Centro de Comando (PC): o menu da esquerda fica recolhido e abre ao passar o rato.",
-    "Os condomínios passam para a Consola do Administrador, cada um com os seus alertas (os avisos da Tesouraria).",
-    "Os outros utilizadores não veem diferença."
+    "Consola do Administrador: os alertas de cada condomínio passam a contar só os exercícios abertos."
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.11.12",
+      "data": "2026-11-29",
+      "novidades": [
+        "Centro de Comando (PC): o menu da esquerda fica recolhido e abre ao passar o rato.",
+        "Os condomínios passam para a Consola do Administrador, cada um com os seus alertas (os avisos da Tesouraria).",
+        "Os outros utilizadores não veem diferença."
+      ],
+      "obrigatoria": false
+    },
     {
       "versao": "26.11.11",
       "data": "2026-11-29",
