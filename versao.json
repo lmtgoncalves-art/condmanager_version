@@ -1,11 +1,19 @@
 {
-  "versao": "26.11.13",
+  "versao": "26.11.14",
   "data": "2026-11-29",
   "novidades": [
-    "Consola do Administrador: os alertas de cada condomínio passam a contar só os exercícios abertos."
+    "Consola do Administrador: o número por cima da foto de cada condomínio conta só os pedidos ao Administrador da aplicação; os outros alertas continuam escritos."
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.11.13",
+      "data": "2026-11-29",
+      "novidades": [
+        "Consola do Administrador: os alertas de cada condomínio passam a contar só os exercícios abertos."
+      ],
+      "obrigatoria": false
+    },
     {
       "versao": "26.11.12",
       "data": "2026-11-29",
