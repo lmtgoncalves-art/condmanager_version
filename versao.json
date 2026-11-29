@@ -1,12 +1,23 @@
 {
-  "versao": "26.11.5",
-  "data": "2026-11-28",
+  "versao": "26.11.6",
+  "data": "2026-11-29",
   "novidades": [
-    "A minha conta › Filtros das listas: escolher se os filtros são limpos ao sair da aplicação (por omissão, sim) e ao mudar de separador.",
-    "Recibos: a lista mostra a data do recibo e a data do recebimento (a laranja quando são diferentes)."
+    "Orçamento: só se aprova se as quotas conferirem (despesas orçadas − outras receitas); a janela mostra a diferença e o caminho Quotas › Calcular pelo orçamento.",
+    "Importação de extratos: botão \"Importar sem recibos\" e aviso na Tesouraria dos recebimentos de condóminos sem recibo.",
+    "Saldo final do extrato comparado à data da última linha; regras sem os nomes dos meses e com números pelo meio.",
+    "Correções: valor dos itens mantém-se ao mudar a data; Simulação › Aplicar grava as quotas; \"Substitui o recibo nº…\" não se perde; próximo nº de recibo certo depois de anular uma importação."
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.11.5",
+      "data": "2026-11-28",
+      "novidades": [
+        "A minha conta › Filtros das listas: escolher se os filtros são limpos ao sair da aplicação (por omissão, sim) e ao mudar de separador.",
+        "Recibos: a lista mostra a data do recibo e a data do recebimento (a laranja quando são diferentes)."
+      ],
+      "obrigatoria": false
+    },
     {
       "versao": "26.11.4",
       "data": "2026-11-28",
