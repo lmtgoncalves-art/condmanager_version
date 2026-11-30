@@ -1,11 +1,20 @@
 {
-  "versao": "26.11.18",
+  "versao": "26.11.19",
   "data": "2026-11-30",
   "novidades": [
-    "Menu do Administrador da aplicação: a pesquisa deixa de mostrar o texto \"Ctrl K\" (o atalho continua a funcionar)."
+    "Configuração › Exercícios › Exercício ao entrar: o do orçamento aprovado, o ano em curso ou sempre um ano escolhido.",
+    "Centro de Comando: a consola da direita pode ser escondida (volta com o botão ♛ da barra de cima)."
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.11.18",
+      "data": "2026-11-30",
+      "novidades": [
+        "Menu do Administrador da aplicação: a pesquisa deixa de mostrar o texto \"Ctrl K\" (o atalho continua a funcionar)."
+      ],
+      "obrigatoria": false
+    },
     {
       "versao": "26.11.17",
       "data": "2026-11-30",
