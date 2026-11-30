@@ -1,11 +1,19 @@
 {
-  "versao": "26.11.14",
-  "data": "2026-11-29",
+  "versao": "26.11.15",
+  "data": "2026-11-30",
   "novidades": [
-    "Consola do Administrador: o número por cima da foto de cada condomínio conta só os pedidos ao Administrador da aplicação; os outros alertas continuam escritos."
+    "Centro de Comando (PC): o nome do condomínio e os exercícios passam para o centro da barra de cima, o utilizador fica ao lado do selo MODO ADMINISTRADOR ♛ e a pesquisa passa para a lupa do menu."
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.11.14",
+      "data": "2026-11-29",
+      "novidades": [
+        "Consola do Administrador: o número por cima da foto de cada condomínio conta só os pedidos ao Administrador da aplicação; os outros alertas continuam escritos."
+      ],
+      "obrigatoria": false
+    },
     {
       "versao": "26.11.13",
       "data": "2026-11-29",
