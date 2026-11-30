@@ -1,11 +1,19 @@
 {
-  "versao": "26.11.16",
+  "versao": "26.11.17",
   "data": "2026-11-30",
   "novidades": [
-    "Centro de Comando (PC): o selo MODO ADMINISTRADOR ♛ passa para o topo da consola da direita e o exercício escolhe-se no ano do caminho."
+    "Ao entrar, cada condomínio abre no exercício do ano em curso só quando o orçamento desse ano está aprovado; até lá, abre no exercício anterior."
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.11.16",
+      "data": "2026-11-30",
+      "novidades": [
+        "Centro de Comando (PC): o selo MODO ADMINISTRADOR ♛ passa para o topo da consola da direita e o exercício escolhe-se no ano do caminho."
+      ],
+      "obrigatoria": false
+    },
     {
       "versao": "26.11.15",
       "data": "2026-11-30",
