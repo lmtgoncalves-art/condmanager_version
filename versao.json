@@ -1,12 +1,21 @@
 {
-  "versao": "26.11.19",
-  "data": "2026-11-30",
+  "versao": "26.11.20",
+  "data": "2026-12-03",
   "novidades": [
-    "Configuração › Exercícios › Exercício ao entrar: o do orçamento aprovado, o ano em curso ou sempre um ano escolhido.",
-    "Centro de Comando: a consola da direita pode ser escondida (volta com o botão ♛ da barra de cima)."
+    "No computador, as páginas abrem-se no botão Menu da barra de cima: um painel com todas as páginas em colunas (para todos os utilizadores).",
+    "Centro de Comando: sai a coluna da esquerda; a saída passa para a barra de cima."
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.11.19",
+      "data": "2026-11-30",
+      "novidades": [
+        "Configuração › Exercícios › Exercício ao entrar: o do orçamento aprovado, o ano em curso ou sempre um ano escolhido.",
+        "Centro de Comando: a consola da direita pode ser escondida (volta com o botão ♛ da barra de cima)."
+      ],
+      "obrigatoria": false
+    },
     {
       "versao": "26.11.18",
       "data": "2026-11-30",
