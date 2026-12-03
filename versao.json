@@ -1,12 +1,22 @@
 {
-  "versao": "26.11.20",
+  "versao": "26.11.21",
   "data": "2026-12-03",
   "novidades": [
-    "No computador, as páginas abrem-se no botão Menu da barra de cima: um painel com todas as páginas em colunas (para todos os utilizadores).",
-    "Centro de Comando: sai a coluna da esquerda; a saída passa para a barra de cima."
+    "Barra de cima mais alta: nome do condomínio e, por baixo, o exercício. O Condomínio e o Exercício escolhem-se dentro do Menu.",
+    "Barra nova no fundo do ecrã com o nome da aplicação e o utilizador.",
+    "Centro de Comando: sem o caminho na barra de cima; condomínios da consola mais compactos."
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.11.20",
+      "data": "2026-12-03",
+      "novidades": [
+        "No computador, as páginas abrem-se no botão Menu da barra de cima: um painel com todas as páginas em colunas (para todos os utilizadores).",
+        "Centro de Comando: sai a coluna da esquerda; a saída passa para a barra de cima."
+      ],
+      "obrigatoria": false
+    },
     {
       "versao": "26.11.19",
       "data": "2026-11-30",
