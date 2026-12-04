@@ -1,13 +1,23 @@
 {
-  "versao": "26.11.21",
-  "data": "2026-12-03",
+  "versao": "26.11.22",
+  "data": "2026-12-04",
   "novidades": [
-    "Barra de cima mais alta: nome do condomínio e, por baixo, o exercício. O Condomínio e o Exercício escolhem-se dentro do Menu.",
-    "Barra nova no fundo do ecrã com o nome da aplicação e o utilizador.",
-    "Centro de Comando: sem o caminho na barra de cima; condomínios da consola mais compactos."
+    "Telemóvel com o mesmo aspeto do computador: botão Menu com o logo (Condomínio, Exercício, pesquisa e páginas), nome do condomínio com o exercício por baixo e barra de baixo com o utilizador.",
+    "Administrador da aplicação no telemóvel: saem os botões dos condomínios; fica a faixa MODO ADMINISTRADOR.",
+    "Imagens do Manual de Utilização e da Ajuda com o computador e o telemóvel lado a lado."
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.11.21",
+      "data": "2026-12-03",
+      "novidades": [
+        "Barra de cima mais alta: nome do condomínio e, por baixo, o exercício. O Condomínio e o Exercício escolhem-se dentro do Menu.",
+        "Barra nova no fundo do ecrã com o nome da aplicação e o utilizador.",
+        "Centro de Comando: sem o caminho na barra de cima; condomínios da consola mais compactos."
+      ],
+      "obrigatoria": false
+    },
     {
       "versao": "26.11.20",
       "data": "2026-12-03",
