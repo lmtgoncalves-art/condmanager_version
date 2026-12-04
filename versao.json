@@ -1,13 +1,22 @@
 {
-  "versao": "26.11.22",
+  "versao": "26.12.4",
   "data": "2026-12-04",
   "novidades": [
-    "Telemóvel com o mesmo aspeto do computador: botão Menu com o logo (Condomínio, Exercício, pesquisa e páginas), nome do condomínio com o exercício por baixo e barra de baixo com o utilizador.",
-    "Administrador da aplicação no telemóvel: saem os botões dos condomínios; fica a faixa MODO ADMINISTRADOR.",
-    "Imagens do Manual de Utilização e da Ajuda com o computador e o telemóvel lado a lado."
+    "Os ícones do Menu passam a ter a cor do ícone no título de cada página.",
+    "Imagens do Manual de Utilização e da Ajuda refeitas."
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.11.22",
+      "data": "2026-12-04",
+      "novidades": [
+        "Telemóvel com o mesmo aspeto do computador: botão Menu com o logo (Condomínio, Exercício, pesquisa e páginas), nome do condomínio com o exercício por baixo e barra de baixo com o utilizador.",
+        "Administrador da aplicação no telemóvel: saem os botões dos condomínios; fica a faixa MODO ADMINISTRADOR.",
+        "Imagens do Manual de Utilização e da Ajuda com o computador e o telemóvel lado a lado."
+      ],
+      "obrigatoria": false
+    },
     {
       "versao": "26.11.21",
       "data": "2026-12-03",
