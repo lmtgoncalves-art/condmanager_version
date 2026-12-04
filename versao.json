@@ -1,12 +1,20 @@
 {
-  "versao": "26.12.4",
+  "versao": "26.12.5",
   "data": "2026-12-04",
   "novidades": [
-    "Os ícones do Menu passam a ter a cor do ícone no título de cada página.",
-    "Imagens do Manual de Utilização e da Ajuda refeitas."
+    "Página de entrada nova: painel verde com o logo a desvanecer para o fundo claro e o cartão Entrar (no telemóvel, o verde em cima e o cartão por baixo)."
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.4",
+      "data": "2026-12-04",
+      "novidades": [
+        "Os ícones do Menu passam a ter a cor do ícone no título de cada página.",
+        "Imagens do Manual de Utilização e da Ajuda refeitas."
+      ],
+      "obrigatoria": false
+    },
     {
       "versao": "26.11.22",
       "data": "2026-12-04",
