@@ -1,11 +1,19 @@
 {
-  "versao": "26.12.5",
-  "data": "2026-12-04",
+  "versao": "26.12.6",
+  "data": "2026-12-05",
   "novidades": [
-    "Página de entrada nova: painel verde com o logo a desvanecer para o fundo claro e o cartão Entrar (no telemóvel, o verde em cima e o cartão por baixo)."
+    "Importação de extratos: a barra com o resumo e os botões Importar/Cancelar passa para cima, sempre visível (em baixo ficava tapada pela barra de baixo)."
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.5",
+      "data": "2026-12-04",
+      "novidades": [
+        "Página de entrada nova: painel verde com o logo a desvanecer para o fundo claro e o cartão Entrar (no telemóvel, o verde em cima e o cartão por baixo)."
+      ],
+      "obrigatoria": false
+    },
     {
       "versao": "26.12.4",
       "data": "2026-12-04",
