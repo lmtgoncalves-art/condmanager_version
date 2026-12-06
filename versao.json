@@ -1,11 +1,21 @@
 {
-  "versao": "26.12.6",
-  "data": "2026-12-05",
+  "versao": "26.12.7",
+  "data": "2026-12-06",
   "novidades": [
-    "Importação de extratos: a barra com o resumo e os botões Importar/Cancelar passa para cima, sempre visível (em baixo ficava tapada pela barra de baixo)."
+    "Importação de extratos: visto \"Regra\" em cada linha classificada — a regra é guardada ao importar (ex.: IMP.SELO, COMISSAO).",
+    "Na barra de cima: \"n regras novas\" para rever e o botão Regras.",
+    "A lista Importar/Ignorar passa a um visto; sai a etiqueta \"novo\"."
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.6",
+      "data": "2026-12-05",
+      "novidades": [
+        "Importação de extratos: a barra com o resumo e os botões Importar/Cancelar passa para cima, sempre visível (em baixo ficava tapada pela barra de baixo)."
+      ],
+      "obrigatoria": false
+    },
     {
       "versao": "26.12.5",
       "data": "2026-12-04",
