@@ -1,11 +1,20 @@
 {
-  "versao": "26.12.10",
+  "versao": "26.12.11",
   "data": "2026-12-18",
   "novidades": [
-    "A procuração deixa de ter a nota \"Pode preencher este PDF…\" no topo."
+    "Relatório e Contas: o detalhe das categorias mostra só os números e o gráfico mensal; nas marcadas com \"notas\", o total de cada observação.",
+    "Convocatória: nada vem marcado por defeito; a procuração sai num PDF à parte; a convocatória já guardada para a mesma data é substituída no Arquivo."
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.10",
+      "data": "2026-12-18",
+      "novidades": [
+        "A procuração deixa de ter a nota \"Pode preencher este PDF…\" no topo."
+      ],
+      "obrigatoria": false
+    },
     {
       "versao": "26.12.9",
       "data": "2026-12-18",
