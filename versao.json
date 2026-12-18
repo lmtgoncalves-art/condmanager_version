@@ -1,13 +1,23 @@
 {
-  "versao": "26.12.7",
-  "data": "2026-12-06",
+  "versao": "26.12.8",
+  "data": "2026-12-18",
   "novidades": [
-    "Importação de extratos: visto \"Regra\" em cada linha classificada — a regra é guardada ao importar (ex.: IMP.SELO, COMISSAO).",
-    "Na barra de cima: \"n regras novas\" para rever e o botão Regras.",
-    "A lista Importar/Ignorar passa a um visto; sai a etiqueta \"novo\"."
+    "Relatórios e documentos com um estilo novo e único, com \"Aplicação desenvolvida por LGonçalves\" no rodapé.",
+    "Aprovação de Contas: Relatório e Contas com a posição a 31/12, proposta de orçamento e quotas do ano seguinte, sem identificar devedores.",
+    "Novos: modelo de procuração (PDF preenchível, também junto à convocatória), lista de presenças e ata preenchida na aplicação."
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.7",
+      "data": "2026-12-06",
+      "novidades": [
+        "Importação de extratos: visto \"Regra\" em cada linha classificada — a regra é guardada ao importar (ex.: IMP.SELO, COMISSAO).",
+        "Na barra de cima: \"n regras novas\" para rever e o botão Regras.",
+        "A lista Importar/Ignorar passa a um visto; sai a etiqueta \"novo\"."
+      ],
+      "obrigatoria": false
+    },
     {
       "versao": "26.12.6",
       "data": "2026-12-05",
