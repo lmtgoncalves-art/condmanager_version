@@ -1,11 +1,25 @@
 {
-  "versao": "26.12.13",
-  "data": "2026-12-18",
+  "versao": "26.12.14",
+  "data": "18/12/2026",
   "novidades": [
-    "Relatório e Contas: os valores em dívida de anos anteriores aparecem separados em quotas e FCR."
+    "Relatório e Contas e proposta de orçamento: ao carregar em PDF ou Imprimir escolhe a versão — para apresentação à assembleia (com capa «Para análise em Assembleia Geral», sem assinaturas) ou depois da assembleia (sem capa, com a aprovação e as assinaturas, para anexar à ata); páginas numeradas «1 de x» sem contar a capa",
+    "Detalhe do relatório escolhido por etiquetas: 1.º clique entra, 2.º com notas, 3.º sai; notas em qualquer categoria",
+    "Quadro «Documentos assinados da assembleia» para anexar o relatório, a lista de presenças, as procurações e a ata assinados",
+    "O nome do condomínio nunca é cortado (documentos e barra da aplicação)",
+    "Procuração: legenda «Assinatura do(a) condómino(a)»",
+    "Modelos de email: lista de frações com a dívida a vermelho e o crédito a verde",
+    "Aviso, declaração de encargos e modelos já não mostram atraso quando um pagamento a mais num período cobre outro"
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.13",
+      "data": "2026-12-18",
+      "novidades": [
+        "Relatório e Contas: os valores em dívida de anos anteriores aparecem separados em quotas e FCR."
+      ],
+      "obrigatoria": false
+    },
     {
       "versao": "26.12.12",
       "data": "2026-12-18",
