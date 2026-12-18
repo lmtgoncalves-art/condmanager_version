@@ -1,13 +1,21 @@
 {
-  "versao": "26.12.12",
+  "versao": "26.12.13",
   "data": "2026-12-18",
   "novidades": [
-    "Modelos de email: convocatória (já com a procuração), ata, lembrete e aviso de obras passam a ser um só email para todos os condóminos, com os endereços em Bcc.",
-    "O modelo só da procuração sai (vai no email da convocatória).",
-    "A dívida nos modelos passa a ser sempre a das Contas Correntes (sem dívidas falsas de trimestres pagos a mais e a menos)."
+    "Relatório e Contas: os valores em dívida de anos anteriores aparecem separados em quotas e FCR."
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.12",
+      "data": "2026-12-18",
+      "novidades": [
+        "Modelos de email: convocatória (já com a procuração), ata, lembrete e aviso de obras passam a ser um só email para todos os condóminos, com os endereços em Bcc.",
+        "O modelo só da procuração sai (vai no email da convocatória).",
+        "A dívida nos modelos passa a ser sempre a das Contas Correntes (sem dívidas falsas de trimestres pagos a mais e a menos)."
+      ],
+      "obrigatoria": false
+    },
     {
       "versao": "26.12.11",
       "data": "2026-12-18",
