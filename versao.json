@@ -1,13 +1,23 @@
 {
-  "versao": "26.12.8",
+  "versao": "26.12.9",
   "data": "2026-12-18",
   "novidades": [
-    "Relatórios e documentos com um estilo novo e único, com \"Aplicação desenvolvida por LGonçalves\" no rodapé.",
-    "Aprovação de Contas: Relatório e Contas com a posição a 31/12, proposta de orçamento e quotas do ano seguinte, sem identificar devedores.",
-    "Novos: modelo de procuração (PDF preenchível, também junto à convocatória), lista de presenças e ata preenchida na aplicação."
+    "Nova página Modelos de email (Condóminos e edifício): textos prontos com os dados de cada fração, para copiar ou abrir no email.",
+    "Pesquisa da fração por nome, código ou andar; nas cobranças, as frações com dívida aparecem primeiro.",
+    "Envelope ✉ nas Contas Correntes e nos Avisos de pagamento abre o modelo já com a fração escolhida."
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.8",
+      "data": "2026-12-18",
+      "novidades": [
+        "Relatórios e documentos com um estilo novo e único, com \"Aplicação desenvolvida por LGonçalves\" no rodapé.",
+        "Aprovação de Contas: Relatório e Contas com a posição a 31/12, proposta de orçamento e quotas do ano seguinte, sem identificar devedores.",
+        "Novos: modelo de procuração (PDF preenchível, também junto à convocatória), lista de presenças e ata preenchida na aplicação."
+      ],
+      "obrigatoria": false
+    },
     {
       "versao": "26.12.7",
       "data": "2026-12-06",
