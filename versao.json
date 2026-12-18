@@ -1,12 +1,22 @@
 {
-  "versao": "26.12.11",
+  "versao": "26.12.12",
   "data": "2026-12-18",
   "novidades": [
-    "Relatório e Contas: o detalhe das categorias mostra só os números e o gráfico mensal; nas marcadas com \"notas\", o total de cada observação.",
-    "Convocatória: nada vem marcado por defeito; a procuração sai num PDF à parte; a convocatória já guardada para a mesma data é substituída no Arquivo."
+    "Modelos de email: convocatória (já com a procuração), ata, lembrete e aviso de obras passam a ser um só email para todos os condóminos, com os endereços em Bcc.",
+    "O modelo só da procuração sai (vai no email da convocatória).",
+    "A dívida nos modelos passa a ser sempre a das Contas Correntes (sem dívidas falsas de trimestres pagos a mais e a menos)."
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.11",
+      "data": "2026-12-18",
+      "novidades": [
+        "Relatório e Contas: o detalhe das categorias mostra só os números e o gráfico mensal; nas marcadas com \"notas\", o total de cada observação.",
+        "Convocatória: nada vem marcado por defeito; a procuração sai num PDF à parte; a convocatória já guardada para a mesma data é substituída no Arquivo."
+      ],
+      "obrigatoria": false
+    },
     {
       "versao": "26.12.10",
       "data": "2026-12-18",
