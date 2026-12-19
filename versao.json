@@ -1,14 +1,23 @@
 {
-  "versao": "26.12.17",
+  "versao": "26.12.18",
   "data": "19/12/2026",
   "novidades": [
-    "Procuração: sem os dados do condomínio em cima (é do condómino)",
-    "Lista de presenças: colunas Entrada, Andar e Fração, por entrada e do andar de cima para o R/C",
-    "Ata: número da ata em destaque, com a data, a hora e o local por baixo",
-    "Relatório e Contas: o card Disponível mostra a variação das contas no ano; o Detalhe tem sempre as 5 despesas mais pesadas, por ordem de peso"
+    "Relatório e Contas: as quotas aparecem numa só linha na Execução do orçamento",
+    "Nota da administração no Relatório e Contas: escreve-se e edita-se na Aprovação de Contas (com «Sugerir texto»); sai a seguir à Execução do orçamento"
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.17",
+      "data": "19/12/2026",
+      "novidades": [
+        "Procuração: sem os dados do condomínio em cima (é do condómino)",
+        "Lista de presenças: colunas Entrada, Andar e Fração, por entrada e do andar de cima para o R/C",
+        "Ata: número da ata em destaque, com a data, a hora e o local por baixo",
+        "Relatório e Contas: o card Disponível mostra a variação das contas no ano; o Detalhe tem sempre as 5 despesas mais pesadas, por ordem de peso"
+      ],
+      "obrigatoria": false
+    },
     {
       "versao": "26.12.16",
       "data": "19/12/2026",
