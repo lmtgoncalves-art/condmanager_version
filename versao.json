@@ -1,11 +1,19 @@
 {
-  "versao": "26.12.19",
+  "versao": "26.12.20",
   "data": "19/12/2026",
   "novidades": [
-    "Correção: no PDF, o nome do condomínio já não se sobrepõe ao tipo de documento quando este é comprido — passa para outra linha"
+    "Simulação de orçamento: a linha Total mostra a variação do total (valor e %) face ao orçamento do ano atual"
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.19",
+      "data": "19/12/2026",
+      "novidades": [
+        "Correção: no PDF, o nome do condomínio já não se sobrepõe ao tipo de documento quando este é comprido — passa para outra linha"
+      ],
+      "obrigatoria": false
+    },
     {
       "versao": "26.12.18",
       "data": "19/12/2026",
