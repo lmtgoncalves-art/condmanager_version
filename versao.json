@@ -1,12 +1,22 @@
 {
-  "versao": "26.12.21",
+  "versao": "26.12.22",
   "data": "19/12/2026",
   "novidades": [
-    "Simulação de orçamento: parte do orçamento já gravado do ano seguinte (os valores aplicados já não parecem perdidos)",
-    "FCR das lojas (Isento só FCR) = FCR do ano anterior × aumento do orçamento, na Simulação e em Quotas › Calcular pelo orçamento"
+    "Relatório e Contas: quotas por fração com as quotas (por trimestre e anual), o FCR e o total bem separados",
+    "Relatório e Contas: sem o número de movimentos e sem o card dos pontos a aprovar (a versão assinada mantém a aprovação e as assinaturas)",
+    "Documentos mais largos no ecrã, com a mesma largura em todos"
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.21",
+      "data": "19/12/2026",
+      "novidades": [
+        "Simulação de orçamento: parte do orçamento já gravado do ano seguinte (os valores aplicados já não parecem perdidos)",
+        "FCR das lojas (Isento só FCR) = FCR do ano anterior × aumento do orçamento, na Simulação e em Quotas › Calcular pelo orçamento"
+      ],
+      "obrigatoria": false
+    },
     {
       "versao": "26.12.20",
       "data": "19/12/2026",
