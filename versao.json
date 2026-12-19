@@ -1,17 +1,27 @@
 {
-  "versao": "26.12.14",
-  "data": "18/12/2026",
+  "versao": "26.12.15",
+  "data": "19/12/2026",
   "novidades": [
-    "Relatório e Contas e proposta de orçamento: ao carregar em PDF ou Imprimir escolhe a versão — para apresentação à assembleia (com capa «Para análise em Assembleia Geral», sem assinaturas) ou depois da assembleia (sem capa, com a aprovação e as assinaturas, para anexar à ata); páginas numeradas «1 de x» sem contar a capa",
-    "Detalhe do relatório escolhido por etiquetas: 1.º clique entra, 2.º com notas, 3.º sai; notas em qualquer categoria",
-    "Quadro «Documentos assinados da assembleia» para anexar o relatório, a lista de presenças, as procurações e a ata assinados",
-    "O nome do condomínio nunca é cortado (documentos e barra da aplicação)",
-    "Procuração: legenda «Assinatura do(a) condómino(a)»",
-    "Modelos de email: lista de frações com a dívida a vermelho e o crédito a verde",
-    "Aviso, declaração de encargos e modelos já não mostram atraso quando um pagamento a mais num período cobre outro"
+    "Documentos: na faixa de cima só o nome do condomínio e o tipo de documento; o logótipo e o nome CondManager passam para o rodapé",
+    "Convocatória: gera só a convocatória (o Relatório e Contas e proposta e a procuração geram-se nos seus botões); em cima já não repete o nome do condomínio nem tem «Aos condóminos do…»",
+    "Ata: lista das assembleias com «apagar ata» e «apagar assembleia»"
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.14",
+      "data": "18/12/2026",
+      "novidades": [
+        "Relatório e Contas e proposta de orçamento: ao carregar em PDF ou Imprimir escolhe a versão — para apresentação à assembleia (com capa «Para análise em Assembleia Geral», sem assinaturas) ou depois da assembleia (sem capa, com a aprovação e as assinaturas, para anexar à ata); páginas numeradas «1 de x» sem contar a capa",
+        "Detalhe do relatório escolhido por etiquetas: 1.º clique entra, 2.º com notas, 3.º sai; notas em qualquer categoria",
+        "Quadro «Documentos assinados da assembleia» para anexar o relatório, a lista de presenças, as procurações e a ata assinados",
+        "O nome do condomínio nunca é cortado (documentos e barra da aplicação)",
+        "Procuração: legenda «Assinatura do(a) condómino(a)»",
+        "Modelos de email: lista de frações com a dívida a vermelho e o crédito a verde",
+        "Aviso, declaração de encargos e modelos já não mostram atraso quando um pagamento a mais num período cobre outro"
+      ],
+      "obrigatoria": false
+    },
     {
       "versao": "26.12.13",
       "data": "2026-12-18",
