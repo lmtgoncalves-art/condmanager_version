@@ -1,12 +1,20 @@
 {
-  "versao": "26.12.18",
+  "versao": "26.12.19",
   "data": "19/12/2026",
   "novidades": [
-    "Relatório e Contas: as quotas aparecem numa só linha na Execução do orçamento",
-    "Nota da administração no Relatório e Contas: escreve-se e edita-se na Aprovação de Contas (com «Sugerir texto»); sai a seguir à Execução do orçamento"
+    "Correção: no PDF, o nome do condomínio já não se sobrepõe ao tipo de documento quando este é comprido — passa para outra linha"
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.18",
+      "data": "19/12/2026",
+      "novidades": [
+        "Relatório e Contas: as quotas aparecem numa só linha na Execução do orçamento",
+        "Nota da administração no Relatório e Contas: escreve-se e edita-se na Aprovação de Contas (com «Sugerir texto»); sai a seguir à Execução do orçamento"
+      ],
+      "obrigatoria": false
+    },
     {
       "versao": "26.12.17",
       "data": "19/12/2026",
