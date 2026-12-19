@@ -1,13 +1,22 @@
 {
-  "versao": "26.12.23",
+  "versao": "26.12.24",
   "data": "19/12/2026",
   "novidades": [
-    "Telemóvel na vertical: listas compactas (Movimentos, Caixa, Recibos, Contas Correntes, Condóminos, Arquivo) e fichas sem arrastar para o lado (Quotas, Orçamento, Simulação); sem a barra do fundo",
-    "Relatório e Contas: o detalhe tem só as categorias escolhidas, por ordem de peso",
-    "Etiquetas do detalhe legíveis no modo escuro; Contas Correntes sem o botão de imprimir"
+    "Relatórios no ecrã do telemóvel em fichas (sem colunas cortadas)",
+    "Relatório e Contas: quotas por fração em três linhas — quotas, FCR e total — com os valores de 2026, aumento e %; sem o estatuto"
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.23",
+      "data": "19/12/2026",
+      "novidades": [
+        "Telemóvel na vertical: listas compactas (Movimentos, Caixa, Recibos, Contas Correntes, Condóminos, Arquivo) e fichas sem arrastar para o lado (Quotas, Orçamento, Simulação); sem a barra do fundo",
+        "Relatório e Contas: o detalhe tem só as categorias escolhidas, por ordem de peso",
+        "Etiquetas do detalhe legíveis no modo escuro; Contas Correntes sem o botão de imprimir"
+      ],
+      "obrigatoria": false
+    },
     {
       "versao": "26.12.22",
       "data": "19/12/2026",
