@@ -1,11 +1,20 @@
 {
-  "versao": "26.12.20",
+  "versao": "26.12.21",
   "data": "19/12/2026",
   "novidades": [
-    "Simulação de orçamento: a linha Total mostra a variação do total (valor e %) face ao orçamento do ano atual"
+    "Simulação de orçamento: parte do orçamento já gravado do ano seguinte (os valores aplicados já não parecem perdidos)",
+    "FCR das lojas (Isento só FCR) = FCR do ano anterior × aumento do orçamento, na Simulação e em Quotas › Calcular pelo orçamento"
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.20",
+      "data": "19/12/2026",
+      "novidades": [
+        "Simulação de orçamento: a linha Total mostra a variação do total (valor e %) face ao orçamento do ano atual"
+      ],
+      "obrigatoria": false
+    },
     {
       "versao": "26.12.19",
       "data": "19/12/2026",
