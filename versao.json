@@ -1,12 +1,22 @@
 {
-  "versao": "26.12.29",
+  "versao": "26.12.30",
   "data": "20/12/2026",
   "novidades": [
-    "Relatório e Contas: no detalhe das despesas os reembolsos abatem e os pagamentos que se anulam por completo deixam de aparecer",
-    "Modelo alternativo 4: linhas dos quadros finas e iguais"
+    "Configuração › Documentos: modelo de todos os documentos (recibos, contas correntes, extratos, declarações, relatórios, assembleia…), com a primeira página real de cada documento antes de guardar",
+    "Opção para não mostrar «CondManager» no rodapé dos documentos para terceiros ou em nenhum",
+    "Modelo alternativo 4: linhas finas também no ecrã; nota final com a data da assembleia"
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.29",
+      "data": "20/12/2026",
+      "novidades": [
+        "Relatório e Contas: no detalhe das despesas os reembolsos abatem e os pagamentos que se anulam por completo deixam de aparecer",
+        "Modelo alternativo 4: linhas dos quadros finas e iguais"
+      ],
+      "obrigatoria": false
+    },
     {
       "versao": "26.12.28",
       "data": "20/12/2026",
