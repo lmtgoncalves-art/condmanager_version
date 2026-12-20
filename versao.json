@@ -1,13 +1,22 @@
 {
-  "versao": "26.12.25",
+  "versao": "26.12.26",
   "data": "20/12/2026",
   "novidades": [
-    "Aprovação de Contas: botão Modelo para escolher o desenho do Relatório e Contas — modelo padrão e alternativos 1 a 6 (no ecrã e no PDF)",
-    "Relatório e Contas sem páginas meio vazias: as partes seguem umas às outras e os títulos nunca ficam sozinhos no fim da página",
-    "Saiu o card «O que cada fração vai pagar»"
+    "Relatório e Contas: saem dois modelos; o botão Modelo tem agora o modelo padrão e os alternativos 1 a 4",
+    "Modelo alternativo 3 (estilo app): o nome do condomínio em destaque no topo e, por baixo, o ano"
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.25",
+      "data": "20/12/2026",
+      "novidades": [
+        "Aprovação de Contas: botão Modelo para escolher o desenho do Relatório e Contas — modelo padrão e alternativos 1 a 6 (no ecrã e no PDF)",
+        "Relatório e Contas sem páginas meio vazias: as partes seguem umas às outras e os títulos nunca ficam sozinhos no fim da página",
+        "Saiu o card «O que cada fração vai pagar»"
+      ],
+      "obrigatoria": false
+    },
     {
       "versao": "26.12.24",
       "data": "19/12/2026",
