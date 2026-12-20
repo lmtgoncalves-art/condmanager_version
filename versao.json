@@ -1,11 +1,20 @@
 {
-  "versao": "26.12.31",
+  "versao": "26.12.32",
   "data": "20/12/2026",
   "novidades": [
-    "Relatório e Contas (versão para a assembleia): nota final com a data da assembleia, igual em todos os modelos"
+    "Relatório e Contas: a mesma estrutura em todos os modelos — capa, resumo, nota da administração (caixa fixa), para onde foi o dinheiro, execução, tesouraria, quotas, detalhe, proposta e quotas por fração",
+    "Modelo alternativo 3: as listas já não deixam páginas meio vazias"
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.31",
+      "data": "20/12/2026",
+      "novidades": [
+        "Relatório e Contas (versão para a assembleia): nota final com a data da assembleia, igual em todos os modelos"
+      ],
+      "obrigatoria": false
+    },
     {
       "versao": "26.12.30",
       "data": "20/12/2026",
