@@ -1,12 +1,22 @@
 {
-  "versao": "26.12.24",
-  "data": "19/12/2026",
+  "versao": "26.12.25",
+  "data": "20/12/2026",
   "novidades": [
-    "Relatórios no ecrã do telemóvel em fichas (sem colunas cortadas)",
-    "Relatório e Contas: quotas por fração em três linhas — quotas, FCR e total — com os valores de 2026, aumento e %; sem o estatuto"
+    "Aprovação de Contas: botão Modelo para escolher o desenho do Relatório e Contas — modelo padrão e alternativos 1 a 6 (no ecrã e no PDF)",
+    "Relatório e Contas sem páginas meio vazias: as partes seguem umas às outras e os títulos nunca ficam sozinhos no fim da página",
+    "Saiu o card «O que cada fração vai pagar»"
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.24",
+      "data": "19/12/2026",
+      "novidades": [
+        "Relatórios no ecrã do telemóvel em fichas (sem colunas cortadas)",
+        "Relatório e Contas: quotas por fração em três linhas — quotas, FCR e total — com os valores de 2026, aumento e %; sem o estatuto"
+      ],
+      "obrigatoria": false
+    },
     {
       "versao": "26.12.23",
       "data": "19/12/2026",
