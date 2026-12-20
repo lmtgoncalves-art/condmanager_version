@@ -1,12 +1,21 @@
 {
-  "versao": "26.12.32",
+  "versao": "26.12.33",
   "data": "20/12/2026",
   "novidades": [
-    "Relatório e Contas: a mesma estrutura em todos os modelos — capa, resumo, nota da administração (caixa fixa), para onde foi o dinheiro, execução, tesouraria, quotas, detalhe, proposta e quotas por fração",
-    "Modelo alternativo 3: as listas já não deixam páginas meio vazias"
+    "Documentos: o nome do condomínio aparece uma só vez e cabe sempre numa linha (letra ajustada), em todos os modelos",
+    "Morada, NIF e email do condomínio no rodapé de todos os documentos"
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.32",
+      "data": "20/12/2026",
+      "novidades": [
+        "Relatório e Contas: a mesma estrutura em todos os modelos — capa, resumo, nota da administração (caixa fixa), para onde foi o dinheiro, execução, tesouraria, quotas, detalhe, proposta e quotas por fração",
+        "Modelo alternativo 3: as listas já não deixam páginas meio vazias"
+      ],
+      "obrigatoria": false
+    },
     {
       "versao": "26.12.31",
       "data": "20/12/2026",
