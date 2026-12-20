@@ -1,12 +1,21 @@
 {
-  "versao": "26.12.27",
+  "versao": "26.12.28",
   "data": "20/12/2026",
   "novidades": [
-    "Convocatória, procuração, lista de presenças e ata saem no modelo escolhido no botão Modelo da Aprovação de Contas",
-    "Modelo alternativo 3: nome do condomínio centrado numa linha; rodapé só com o condomínio, a página e CondManager"
+    "Auditoria passa a página própria no menu Dia a dia, com regras duplicadas e mesmo descritivo com classificações diferentes",
+    "PDF: o cabeçalho dos quadros repete-se em cada página, quadros pequenos já não se partem e as linhas ficam todas finas"
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.27",
+      "data": "20/12/2026",
+      "novidades": [
+        "Convocatória, procuração, lista de presenças e ata saem no modelo escolhido no botão Modelo da Aprovação de Contas",
+        "Modelo alternativo 3: nome do condomínio centrado numa linha; rodapé só com o condomínio, a página e CondManager"
+      ],
+      "obrigatoria": false
+    },
     {
       "versao": "26.12.26",
       "data": "20/12/2026",
