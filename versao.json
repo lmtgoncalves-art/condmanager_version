@@ -1,12 +1,21 @@
 {
-  "versao": "26.12.26",
+  "versao": "26.12.27",
   "data": "20/12/2026",
   "novidades": [
-    "Relatório e Contas: saem dois modelos; o botão Modelo tem agora o modelo padrão e os alternativos 1 a 4",
-    "Modelo alternativo 3 (estilo app): o nome do condomínio em destaque no topo e, por baixo, o ano"
+    "Convocatória, procuração, lista de presenças e ata saem no modelo escolhido no botão Modelo da Aprovação de Contas",
+    "Modelo alternativo 3: nome do condomínio centrado numa linha; rodapé só com o condomínio, a página e CondManager"
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.26",
+      "data": "20/12/2026",
+      "novidades": [
+        "Relatório e Contas: saem dois modelos; o botão Modelo tem agora o modelo padrão e os alternativos 1 a 4",
+        "Modelo alternativo 3 (estilo app): o nome do condomínio em destaque no topo e, por baixo, o ano"
+      ],
+      "obrigatoria": false
+    },
     {
       "versao": "26.12.25",
       "data": "20/12/2026",
