@@ -1,12 +1,21 @@
 {
-  "versao": "26.12.28",
+  "versao": "26.12.29",
   "data": "20/12/2026",
   "novidades": [
-    "Auditoria passa a página própria no menu Dia a dia, com regras duplicadas e mesmo descritivo com classificações diferentes",
-    "PDF: o cabeçalho dos quadros repete-se em cada página, quadros pequenos já não se partem e as linhas ficam todas finas"
+    "Relatório e Contas: no detalhe das despesas os reembolsos abatem e os pagamentos que se anulam por completo deixam de aparecer",
+    "Modelo alternativo 4: linhas dos quadros finas e iguais"
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.28",
+      "data": "20/12/2026",
+      "novidades": [
+        "Auditoria passa a página própria no menu Dia a dia, com regras duplicadas e mesmo descritivo com classificações diferentes",
+        "PDF: o cabeçalho dos quadros repete-se em cada página, quadros pequenos já não se partem e as linhas ficam todas finas"
+      ],
+      "obrigatoria": false
+    },
     {
       "versao": "26.12.27",
       "data": "20/12/2026",
