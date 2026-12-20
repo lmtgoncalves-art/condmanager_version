@@ -1,12 +1,21 @@
 {
-  "versao": "26.12.33",
+  "versao": "26.12.34",
   "data": "20/12/2026",
   "novidades": [
-    "Documentos: o nome do condomínio aparece uma só vez e cabe sempre numa linha (letra ajustada), em todos os modelos",
-    "Morada, NIF e email do condomínio no rodapé de todos os documentos"
+    "Rodapé igual em todos os documentos e modelos: morada • NIF • email; CondManager • LGonçalves e a página",
+    "Modelo alternativo 1: o nome do condomínio no cabeçalho do Relatório e Contas e o ano com menos destaque"
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.33",
+      "data": "20/12/2026",
+      "novidades": [
+        "Documentos: o nome do condomínio aparece uma só vez e cabe sempre numa linha (letra ajustada), em todos os modelos",
+        "Morada, NIF e email do condomínio no rodapé de todos os documentos"
+      ],
+      "obrigatoria": false
+    },
     {
       "versao": "26.12.32",
       "data": "20/12/2026",
