@@ -1,14 +1,24 @@
 {
-  "versao": "26.12.37",
+  "versao": "26.12.38",
   "data": "21/12/2026",
   "novidades": [
-    "Dados do condómino no mesmo sítio em todos os documentos e modelos: nome e NIF à esquerda; fração a verde e grande, entrada e andar por baixo, à direita",
-    "Recibo com a fração em destaque, como os outros documentos",
-    "Aviso de pagamento sem repetir o nome e a fração no texto",
-    "PDF gerado no telemóvel igual ao do computador"
+    "Extrato, aviso de pagamento e carta do seguro: o nome do documento passa para a etiqueta de cima, sem repetição",
+    "Declaração de não dívida sem número: ficheiro e Arquivo com a fração e a data de emissão",
+    "Carta do seguro: «…ultrapassada ou não foi facultada»"
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.37",
+      "data": "21/12/2026",
+      "novidades": [
+        "Dados do condómino no mesmo sítio em todos os documentos e modelos: nome e NIF à esquerda; fração a verde e grande, entrada e andar por baixo, à direita",
+        "Recibo com a fração em destaque, como os outros documentos",
+        "Aviso de pagamento sem repetir o nome e a fração no texto",
+        "PDF gerado no telemóvel igual ao do computador"
+      ],
+      "obrigatoria": false
+    },
     {
       "versao": "26.12.36",
       "data": "21/12/2026",
