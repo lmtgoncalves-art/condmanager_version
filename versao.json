@@ -1,12 +1,22 @@
 {
-  "versao": "26.12.35",
+  "versao": "26.12.36",
   "data": "21/12/2026",
   "novidades": [
-    "Extrato da fração, declaração, aviso e carta do seguro: título ao lado dos dados do condómino",
-    "Extrato da fração numa só folha, com a assinatura da administração"
+    "Extrato da fração, declaração, aviso e carta do seguro: dados do condómino à esquerda e título à direita",
+    "Extrato da fração: quando passa para a segunda folha, leva as últimas linhas do quadro com a assinatura",
+    "Extrato com as linhas como antes da 26.12.35"
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.35",
+      "data": "21/12/2026",
+      "novidades": [
+        "Extrato da fração, declaração, aviso e carta do seguro: título ao lado dos dados do condómino",
+        "Extrato da fração numa só folha, com a assinatura da administração"
+      ],
+      "obrigatoria": false
+    },
     {
       "versao": "26.12.34",
       "data": "20/12/2026",
