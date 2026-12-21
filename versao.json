@@ -1,13 +1,22 @@
 {
-  "versao": "26.12.38",
+  "versao": "26.12.39",
   "data": "21/12/2026",
   "novidades": [
-    "Extrato, aviso de pagamento e carta do seguro: o nome do documento passa para a etiqueta de cima, sem repetição",
-    "Declaração de não dívida sem número: ficheiro e Arquivo com a fração e a data de emissão",
-    "Carta do seguro: «…ultrapassada ou não foi facultada»"
+    "Recibo: assinatura com os nomes dos administradores, como no extrato",
+    "Aviso de pagamento sem o período (trimestre) no título"
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.38",
+      "data": "21/12/2026",
+      "novidades": [
+        "Extrato, aviso de pagamento e carta do seguro: o nome do documento passa para a etiqueta de cima, sem repetição",
+        "Declaração de não dívida sem número: ficheiro e Arquivo com a fração e a data de emissão",
+        "Carta do seguro: «…ultrapassada ou não foi facultada»"
+      ],
+      "obrigatoria": false
+    },
     {
       "versao": "26.12.37",
       "data": "21/12/2026",
