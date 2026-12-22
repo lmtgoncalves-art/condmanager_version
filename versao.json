@@ -1,9 +1,14 @@
 {
-  "versao": "26.12.41",
+  "versao": "26.12.42",
   "data": "22/12/2026",
-  "novidades": "Página Início nova, onde o condomínio passa a abrir: Disponibilidades e Fundo Comum de Reserva com as contas por baixo, resultado do ano, quotas cobradas, dívida de condóminos, despesas vs orçamento, gráfico mensal e prazos. Os avisos de licença, cópias de segurança, versão nova e tentativas de entrada passam para o Início.",
+  "novidades": "Início: as Disponibilidades, o Fundo Comum de Reserva e o Resultado do ano ficam numa moldura com barra colorida e os sinais + / − mostram que os cartões de baixo dão o valor de cima; novos cartões Receitas e Despesas por baixo do Resultado.",
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.41",
+      "data": "22/12/2026",
+      "novidades": "Página Início nova, onde o condomínio passa a abrir: Disponibilidades e Fundo Comum de Reserva com as contas por baixo, resultado do ano, quotas cobradas, dívida de condóminos, despesas vs orçamento, gráfico mensal e prazos. Os avisos de licença, cópias de segurança, versão nova e tentativas de entrada passam para o Início."
+    },
     {
       "versao": "26.12.40",
       "data": "22/12/2026",
