@@ -1,13 +1,18 @@
 {
-  "versao": "26.12.40",
+  "versao": "26.12.41",
   "data": "22/12/2026",
-  "novidades": [
-    "Nome único «Declaração de não dívida» em toda a aplicação",
-    "Entrada e andar sem repetições nos documentos; PDF gerado no telemóvel igual ao do computador",
-    "Manuais revistos"
-  ],
+  "novidades": "Página Início nova, onde o condomínio passa a abrir: Disponibilidades e Fundo Comum de Reserva com as contas por baixo, resultado do ano, quotas cobradas, dívida de condóminos, despesas vs orçamento, gráfico mensal e prazos. Os avisos de licença, cópias de segurança, versão nova e tentativas de entrada passam para o Início.",
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.40",
+      "data": "22/12/2026",
+      "novidades": [
+        "Nome único «Declaração de não dívida» em toda a aplicação",
+        "Entrada e andar sem repetições nos documentos; PDF gerado no telemóvel igual ao do computador",
+        "Manuais revistos"
+      ]
+    },
     {
       "versao": "26.12.39",
       "data": "21/12/2026",
