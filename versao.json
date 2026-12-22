@@ -1,12 +1,22 @@
 {
-  "versao": "26.12.39",
-  "data": "21/12/2026",
+  "versao": "26.12.40",
+  "data": "22/12/2026",
   "novidades": [
-    "Recibo: assinatura com os nomes dos administradores, como no extrato",
-    "Aviso de pagamento sem o período (trimestre) no título"
+    "Nome único «Declaração de não dívida» em toda a aplicação",
+    "Entrada e andar sem repetições nos documentos; PDF gerado no telemóvel igual ao do computador",
+    "Manuais revistos"
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.39",
+      "data": "21/12/2026",
+      "novidades": [
+        "Recibo: assinatura com os nomes dos administradores, como no extrato",
+        "Aviso de pagamento sem o período (trimestre) no título"
+      ],
+      "obrigatoria": false
+    },
     {
       "versao": "26.12.38",
       "data": "21/12/2026",
