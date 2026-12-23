@@ -1,9 +1,14 @@
 {
-  "versao": "26.12.42",
-  "data": "22/12/2026",
-  "novidades": "Início: as Disponibilidades, o Fundo Comum de Reserva e o Resultado do ano ficam numa moldura com barra colorida e os sinais + / − mostram que os cartões de baixo dão o valor de cima; novos cartões Receitas e Despesas por baixo do Resultado.",
+  "versao": "26.12.43",
+  "data": "23/12/2026",
+  "novidades": "Equipamentos: novo separador Configuração › Equipamentos com periodicidade e lembrete por tipo; nos Prazos aparece «Pedir a inspeção periódica» dos elevadores 2 meses antes do fim; lápis para editar cada equipamento e corrigir a data da última inspeção; tipo novo Extração de fumos. A base de dados é atualizada automaticamente.",
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.42",
+      "data": "22/12/2026",
+      "novidades": "Início: as Disponibilidades, o Fundo Comum de Reserva e o Resultado do ano ficam numa moldura com barra colorida e os sinais + / − mostram que os cartões de baixo dão o valor de cima; novos cartões Receitas e Despesas por baixo do Resultado."
+    },
     {
       "versao": "26.12.41",
       "data": "22/12/2026",
