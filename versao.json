@@ -1,9 +1,15 @@
 {
-  "versao": "26.12.46",
+  "versao": "26.12.47",
   "data": "29/12/2026",
-  "novidades": "Adiantamentos: as quotas do ano seguinte pagas antes de 31 de dezembro ficam fora do ano em que entraram (aparecem no Relatório e Contas como saldo no banco) e lançam-se no ano seguinte com os primeiros recibos. Corrige um erro que podia aparecer no telemóvel ao mudar de condomínio ou de ano.",
+  "novidades": "Adiantamentos: cartão na Tesouraria e no Início (sempre visível); na janela de lançamento, com o orçamento por aprovar, as quotas aparecem como «previsto»; o Relatório e Contas deixa de mostrar os adiantamentos.",
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.46",
+      "data": "29/12/2026",
+      "novidades": "Adiantamentos: as quotas do ano seguinte pagas antes de 31 de dezembro ficam fora do ano em que entraram (aparecem no Relatório e Contas como saldo no banco) e lançam-se no ano seguinte com os primeiros recibos. Corrige um erro que podia aparecer no telemóvel ao mudar de condomínio ou de ano.",
+      "obrigatoria": false
+    },
     {
       "versao": "26.12.45",
       "data": "23/12/2026",
