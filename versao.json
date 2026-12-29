@@ -1,9 +1,15 @@
 {
-  "versao": "26.12.45",
-  "data": "23/12/2026",
-  "novidades": "O quadro Prazos do Início e da Tesouraria passa a chamar-se Alertas e mostra também os seguros em falta ou expirados e o extrato por importar (saem os avisos do topo).",
+  "versao": "26.12.46",
+  "data": "29/12/2026",
+  "novidades": "Adiantamentos: as quotas do ano seguinte pagas antes de 31 de dezembro ficam fora do ano em que entraram (aparecem no Relatório e Contas como saldo no banco) e lançam-se no ano seguinte com os primeiros recibos. Corrige um erro que podia aparecer no telemóvel ao mudar de condomínio ou de ano.",
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.45",
+      "data": "23/12/2026",
+      "novidades": "O quadro Prazos do Início e da Tesouraria passa a chamar-se Alertas e mostra também os seguros em falta ou expirados e o extrato por importar (saem os avisos do topo).",
+      "obrigatoria": false
+    },
     {
       "versao": "26.12.44",
       "data": "23/12/2026",
