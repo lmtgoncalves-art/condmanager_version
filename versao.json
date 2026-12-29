@@ -1,9 +1,15 @@
 {
-  "versao": "26.12.47",
+  "versao": "26.12.48",
   "data": "29/12/2026",
-  "novidades": "Adiantamentos: cartão na Tesouraria e no Início (sempre visível); na janela de lançamento, com o orçamento por aprovar, as quotas aparecem como «previsto»; o Relatório e Contas deixa de mostrar os adiantamentos.",
+  "novidades": "Início: as Quotas cobradas mostram o FCR à parte (com o que falta cobrar) e as Despesas vs orçamento mostram também o ano anterior.",
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.47",
+      "data": "29/12/2026",
+      "novidades": "Adiantamentos: cartão na Tesouraria e no Início (sempre visível); na janela de lançamento, com o orçamento por aprovar, as quotas aparecem como «previsto»; o Relatório e Contas deixa de mostrar os adiantamentos.",
+      "obrigatoria": false
+    },
     {
       "versao": "26.12.46",
       "data": "29/12/2026",
