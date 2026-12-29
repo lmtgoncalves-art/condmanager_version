@@ -1,9 +1,15 @@
 {
-  "versao": "26.12.48",
+  "versao": "26.12.49",
   "data": "29/12/2026",
-  "novidades": "Início: as Quotas cobradas mostram o FCR à parte (com o que falta cobrar) e as Despesas vs orçamento mostram também o ano anterior.",
+  "novidades": "Início: as despesas do ano passam a comparar com as despesas do ano anterior; «Adiantamentos para …» com fundo branco no Início e na Tesouraria.",
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.48",
+      "data": "29/12/2026",
+      "novidades": "Início: as Quotas cobradas mostram o FCR à parte (com o que falta cobrar) e as Despesas vs orçamento mostram também o ano anterior.",
+      "obrigatoria": false
+    },
     {
       "versao": "26.12.47",
       "data": "29/12/2026",
