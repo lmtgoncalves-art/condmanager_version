@@ -1,9 +1,15 @@
 {
-  "versao": "26.12.49",
+  "versao": "26.12.50",
   "data": "29/12/2026",
-  "novidades": "Início: as despesas do ano passam a comparar com as despesas do ano anterior; «Adiantamentos para …» com fundo branco no Início e na Tesouraria.",
+  "novidades": "Tesouraria: o cartão dos adiantamentos fica com o mesmo contorno das contas.",
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.49",
+      "data": "29/12/2026",
+      "novidades": "Início: as despesas do ano passam a comparar com as despesas do ano anterior; «Adiantamentos para …» com fundo branco no Início e na Tesouraria.",
+      "obrigatoria": false
+    },
     {
       "versao": "26.12.48",
       "data": "29/12/2026",
