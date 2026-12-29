@@ -1,9 +1,15 @@
 {
-  "versao": "26.12.50",
+  "versao": "26.12.51",
   "data": "29/12/2026",
-  "novidades": "Tesouraria: o cartão dos adiantamentos fica com o mesmo contorno das contas.",
+  "novidades": "Início: o FCR por cobrar passa a bater com as contas correntes (inclui o FCR transitado; restos de arredondamento não contam).",
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.50",
+      "data": "29/12/2026",
+      "novidades": "Tesouraria: o cartão dos adiantamentos fica com o mesmo contorno das contas.",
+      "obrigatoria": false
+    },
     {
       "versao": "26.12.49",
       "data": "29/12/2026",
