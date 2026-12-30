@@ -1,9 +1,15 @@
 {
-  "versao": "26.12.51",
-  "data": "29/12/2026",
-  "novidades": "Início: o FCR por cobrar passa a bater com as contas correntes (inclui o FCR transitado; restos de arredondamento não contam).",
+  "versao": "26.12.52",
+  "data": "30/12/2026",
+  "novidades": "Assistente de fecho do exercício (verificações, aprovação das contas com a ata, orçamento do ano seguinte, revisão dos saldos que transitam e fecho); enquanto o ano anterior estiver aberto, o ano seguinte usa os saldos do dia; alertas para preparar o orçamento (1 de dezembro), fechar o exercício e registar a aprovação das contas.",
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.51",
+      "data": "29/12/2026",
+      "novidades": "Início: o FCR por cobrar passa a bater com as contas correntes (inclui o FCR transitado; restos de arredondamento não contam).",
+      "obrigatoria": false
+    },
     {
       "versao": "26.12.50",
       "data": "29/12/2026",
