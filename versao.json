@@ -1,11 +1,20 @@
 {
-  "versao": "26.12.55",
+  "versao": "26.12.56",
   "data": "30/12/2026",
   "novidades": [
-    "Botões todos no mesmo formato (Auditoria, Contas Correntes, Tesouraria, detalhe das Despesas, Importação de extratos)"
+    "Sai a conferência da caixa (página Caixa e folhas de caixa)",
+    "Tesouraria: a conferência com o banco só aparece nas contas com extrato com saldo no ano"
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.55",
+      "data": "30/12/2026",
+      "obrigatoria": false,
+      "novidades": [
+        "Botões todos no mesmo formato (Auditoria, Contas Correntes, Tesouraria, detalhe das Despesas, Importação de extratos)"
+      ]
+    },
     {
       "versao": "26.12.54",
       "data": "30/12/2026",
