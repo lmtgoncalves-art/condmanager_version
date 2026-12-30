@@ -1,11 +1,19 @@
 {
-  "versao": "26.12.58",
+  "versao": "26.12.59",
   "data": "30/12/2026",
   "novidades": [
-    "Excel resumo da Aprovação de contas revisto: linhas mais altas, colunas mais claras e diferenças a vermelho quando sobem e a verde quando descem"
+    "Excel resumo: título do Resumo em duas linhas, subtítulos mais curtos e menos espaço entre as despesas e as receitas"
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.58",
+      "data": "30/12/2026",
+      "obrigatoria": false,
+      "novidades": [
+        "Excel resumo da Aprovação de contas revisto: linhas mais altas, colunas mais claras e diferenças a vermelho quando sobem e a verde quando descem"
+      ]
+    },
     {
       "versao": "26.12.57",
       "data": "30/12/2026",
