@@ -1,15 +1,23 @@
 {
-  "versao": "26.12.53",
+  "versao": "26.12.54",
   "data": "30/12/2026",
   "novidades": [
-    "Fecho do exercício no Menu (Quotas e contas); sai o botão «Fechar o ano» de Configuração › Exercícios",
-    "Configuração › Exercícios com colunas para o estado do ano, do orçamento e do relatório e contas, com a ata de cada um e ligação para a ver",
-    "Novo aspeto: cêntimos mais pequenos, esqueleto ao carregar, ecrãs vazios com desenho, marca de água, data e versão no Menu",
-    "Movimentos: só a lista desce, com o cabeçalho e os totais sempre à vista",
-    "Tesouraria nova: conferência com o banco em cada conta, registar movimento de caixa, evolução do saldo e o que está por tratar"
+    "Os exemplos dos campos (pesquisa do Registo do condomínio, Identificação e Migrar condomínio) passam a usar só dados fictícios"
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.53",
+      "data": "30/12/2026",
+      "obrigatoria": false,
+      "novidades": [
+        "Fecho do exercício no Menu (Quotas e contas); sai o botão «Fechar o ano» de Configuração › Exercícios",
+        "Configuração › Exercícios com colunas para o estado do ano, do orçamento e do relatório e contas, com a ata de cada um e ligação para a ver",
+        "Novo aspeto: cêntimos mais pequenos, esqueleto ao carregar, ecrãs vazios com desenho, marca de água, data e versão no Menu",
+        "Movimentos: só a lista desce, com o cabeçalho e os totais sempre à vista",
+        "Tesouraria nova: conferência com o banco em cada conta, registar movimento de caixa, evolução do saldo e o que está por tratar"
+      ]
+    },
     {
       "versao": "26.12.52",
       "data": "30/12/2026",
