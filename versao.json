@@ -1,9 +1,21 @@
 {
-  "versao": "26.12.52",
+  "versao": "26.12.53",
   "data": "30/12/2026",
-  "novidades": "Assistente de fecho do exercício (verificações, aprovação das contas com a ata, orçamento do ano seguinte, revisão dos saldos que transitam e fecho); enquanto o ano anterior estiver aberto, o ano seguinte usa os saldos do dia; alertas para preparar o orçamento (1 de dezembro), fechar o exercício e registar a aprovação das contas.",
+  "novidades": [
+    "Fecho do exercício no Menu (Quotas e contas); sai o botão «Fechar o ano» de Configuração › Exercícios",
+    "Configuração › Exercícios com colunas para o estado do ano, do orçamento e do relatório e contas, com a ata de cada um e ligação para a ver",
+    "Novo aspeto: cêntimos mais pequenos, esqueleto ao carregar, ecrãs vazios com desenho, marca de água, data e versão no Menu",
+    "Movimentos: só a lista desce, com o cabeçalho e os totais sempre à vista",
+    "Tesouraria nova: conferência com o banco em cada conta, registar movimento de caixa, evolução do saldo e o que está por tratar"
+  ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.52",
+      "data": "30/12/2026",
+      "obrigatoria": false,
+      "novidades": "Assistente de fecho do exercício (verificações, aprovação das contas com a ata, orçamento do ano seguinte, revisão dos saldos que transitam e fecho); enquanto o ano anterior estiver aberto, o ano seguinte usa os saldos do dia; alertas para preparar o orçamento (1 de dezembro), fechar o exercício e registar a aprovação das contas."
+    },
     {
       "versao": "26.12.51",
       "data": "29/12/2026",
