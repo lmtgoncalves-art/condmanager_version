@@ -1,11 +1,19 @@
 {
-  "versao": "26.12.57",
+  "versao": "26.12.58",
   "data": "30/12/2026",
   "novidades": [
-    "Aprovação de contas: botão «Contas e orçamento» com o Excel resumo (despesas e receitas, orçamento do ano seguinte e impacto por fração, com espaço para notas e pronto a imprimir) e o Relatório e proposta em PDF"
+    "Excel resumo da Aprovação de contas revisto: linhas mais altas, colunas mais claras e diferenças a vermelho quando sobem e a verde quando descem"
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.57",
+      "data": "30/12/2026",
+      "obrigatoria": false,
+      "novidades": [
+        "Aprovação de contas: botão «Contas e orçamento» com o Excel resumo (despesas e receitas, orçamento do ano seguinte e impacto por fração, com espaço para notas e pronto a imprimir) e o Relatório e proposta em PDF"
+      ]
+    },
     {
       "versao": "26.12.56",
       "data": "30/12/2026",
