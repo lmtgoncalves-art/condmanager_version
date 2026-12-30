@@ -1,14 +1,23 @@
 {
-  "versao": "26.12.61",
+  "versao": "26.12.62",
   "data": "30/12/2026",
   "novidades": [
-    "Convocatória: na ordem de trabalhos proposta, a eleição da administração passa para antes da votação do orçamento.",
-    "Excel resumo: a última linha passa a «Saldo do ano (receitas − despesas)».",
-    "Excel resumo: no Resumo, as receitas aparecem divididas por origem (quotas do ano, quotas extra, FCR do ano, anos anteriores, outras receitas e juros).",
-    "Excel resumo: o Resumo deixa de mostrar as despesas do ano anterior (continuam na folha Despesas e receitas)."
+    "Excel resumo: o resultado do ano (receitas do ano − despesas) passa a ser igual ao do Relatório e Contas e do Início.",
+    "Excel resumo: o saldo de tesouraria do ano aparece à parte, somando o FCR do ano e o que entrou de anos anteriores."
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.61",
+      "data": "30/12/2026",
+      "obrigatoria": false,
+      "novidades": [
+        "Convocatória: na ordem de trabalhos proposta, a eleição da administração passa para antes da votação do orçamento.",
+        "Excel resumo: a última linha passa a «Saldo do ano (receitas − despesas)».",
+        "Excel resumo: no Resumo, as receitas aparecem divididas por origem (quotas do ano, quotas extra, FCR do ano, anos anteriores, outras receitas e juros).",
+        "Excel resumo: o Resumo deixa de mostrar as despesas do ano anterior (continuam na folha Despesas e receitas)."
+      ]
+    },
     {
       "versao": "26.12.60",
       "data": "30/12/2026",
