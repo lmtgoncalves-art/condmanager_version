@@ -1,12 +1,20 @@
 {
-  "versao": "26.12.56",
+  "versao": "26.12.57",
   "data": "30/12/2026",
   "novidades": [
-    "Sai a conferência da caixa (página Caixa e folhas de caixa)",
-    "Tesouraria: a conferência com o banco só aparece nas contas com extrato com saldo no ano"
+    "Aprovação de contas: botão «Contas e orçamento» com o Excel resumo (despesas e receitas, orçamento do ano seguinte e impacto por fração, com espaço para notas e pronto a imprimir) e o Relatório e proposta em PDF"
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.56",
+      "data": "30/12/2026",
+      "obrigatoria": false,
+      "novidades": [
+        "Sai a conferência da caixa (página Caixa e folhas de caixa)",
+        "Tesouraria: a conferência com o banco só aparece nas contas com extrato com saldo no ano"
+      ]
+    },
     {
       "versao": "26.12.55",
       "data": "30/12/2026",
