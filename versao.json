@@ -1,11 +1,22 @@
 {
-  "versao": "26.12.60",
+  "versao": "26.12.61",
   "data": "30/12/2026",
   "novidades": [
-    "Excel resumo: folha nova com o detalhe das obras e reparações do ano (descrição tirada das notas dos movimentos)"
+    "Convocatória: na ordem de trabalhos proposta, a eleição da administração passa para antes da votação do orçamento.",
+    "Excel resumo: a última linha passa a «Saldo do ano (receitas − despesas)».",
+    "Excel resumo: no Resumo, as receitas aparecem divididas por origem (quotas do ano, quotas extra, FCR do ano, anos anteriores, outras receitas e juros).",
+    "Excel resumo: o Resumo deixa de mostrar as despesas do ano anterior (continuam na folha Despesas e receitas)."
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.60",
+      "data": "30/12/2026",
+      "obrigatoria": false,
+      "novidades": [
+        "Excel resumo: folha nova com o detalhe das obras e reparações do ano (descrição tirada das notas dos movimentos)"
+      ]
+    },
     {
       "versao": "26.12.59",
       "data": "30/12/2026",
