@@ -1,11 +1,19 @@
 {
-  "versao": "26.12.59",
+  "versao": "26.12.60",
   "data": "30/12/2026",
   "novidades": [
-    "Excel resumo: título do Resumo em duas linhas, subtítulos mais curtos e menos espaço entre as despesas e as receitas"
+    "Excel resumo: folha nova com o detalhe das obras e reparações do ano (descrição tirada das notas dos movimentos)"
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.59",
+      "data": "30/12/2026",
+      "obrigatoria": false,
+      "novidades": [
+        "Excel resumo: título do Resumo em duas linhas, subtítulos mais curtos e menos espaço entre as despesas e as receitas"
+      ]
+    },
     {
       "versao": "26.12.58",
       "data": "30/12/2026",
