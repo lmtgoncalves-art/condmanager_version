@@ -1,11 +1,19 @@
 {
-  "versao": "26.12.54",
+  "versao": "26.12.55",
   "data": "30/12/2026",
   "novidades": [
-    "Os exemplos dos campos (pesquisa do Registo do condomínio, Identificação e Migrar condomínio) passam a usar só dados fictícios"
+    "Botões todos no mesmo formato (Auditoria, Contas Correntes, Tesouraria, detalhe das Despesas, Importação de extratos)"
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.54",
+      "data": "30/12/2026",
+      "obrigatoria": false,
+      "novidades": [
+        "Os exemplos dos campos (pesquisa do Registo do condomínio, Identificação e Migrar condomínio) passam a usar só dados fictícios"
+      ]
+    },
     {
       "versao": "26.12.53",
       "data": "30/12/2026",
