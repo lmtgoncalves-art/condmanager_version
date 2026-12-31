@@ -1,12 +1,21 @@
 {
-  "versao": "26.12.62",
-  "data": "30/12/2026",
+  "versao": "26.12.63",
+  "data": "31/12/2026",
   "novidades": [
-    "Excel resumo: o resultado do ano (receitas do ano − despesas) passa a ser igual ao do Relatório e Contas e do Início.",
-    "Excel resumo: o saldo de tesouraria do ano aparece à parte, somando o FCR do ano e o que entrou de anos anteriores."
+    "Movimentos com mais de 2 casas decimais (pagamentos repartidos vindos da migração do Excel) passam a cêntimos, mantendo o total de cada pagamento e o recibo.",
+    "Início: o resultado do ano deixa de contar as quotas e o FCR de anos anteriores — igual ao Relatório e Contas e ao Excel resumo."
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.62",
+      "data": "30/12/2026",
+      "obrigatoria": false,
+      "novidades": [
+        "Excel resumo: o resultado do ano (receitas do ano − despesas) passa a ser igual ao do Relatório e Contas e do Início.",
+        "Excel resumo: o saldo de tesouraria do ano aparece à parte, somando o FCR do ano e o que entrou de anos anteriores."
+      ]
+    },
     {
       "versao": "26.12.61",
       "data": "30/12/2026",
