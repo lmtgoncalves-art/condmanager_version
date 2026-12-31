@@ -1,12 +1,23 @@
 {
-  "versao": "26.12.66",
+  "versao": "26.12.67",
   "data": "31/12/2026",
   "novidades": [
-    "Início: Quotas cobradas passa a mostrar as quotas efetivamente recebidas — o mesmo valor das contas correntes, dos relatórios e do Excel.",
-    "Relatórios e Aprovação: a variação do disponível passa a chamar-se «variação no ano», para não se confundir com o saldo de tesouraria."
+    "Tesouraria: sai a faixa «Banco a … confere com o banco».",
+    "Excel resumo: os saldos das contas com o saldo a 01/01, o saldo final e a variação no ano.",
+    "Excel resumo: a folha «Impacto por fração» passa a «Quotas AAAA», com a quota e a variação por trimestre e a variação em %.",
+    "Excel resumo: folha nova «Validações», só para conferir o ficheiro (fundo «NÃO IMPRIMIR»)."
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.66",
+      "data": "31/12/2026",
+      "obrigatoria": false,
+      "novidades": [
+        "Início: Quotas cobradas passa a mostrar as quotas efetivamente recebidas — o mesmo valor das contas correntes, dos relatórios e do Excel.",
+        "Relatórios e Aprovação: a variação do disponível passa a chamar-se «variação no ano», para não se confundir com o saldo de tesouraria."
+      ]
+    },
     {
       "versao": "26.12.65",
       "data": "31/12/2026",
