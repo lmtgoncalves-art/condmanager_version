@@ -1,12 +1,22 @@
 {
-  "versao": "26.12.63",
+  "versao": "26.12.64",
   "data": "31/12/2026",
   "novidades": [
-    "Movimentos com mais de 2 casas decimais (pagamentos repartidos vindos da migração do Excel) passam a cêntimos, mantendo o total de cada pagamento e o recibo.",
-    "Início: o resultado do ano deixa de contar as quotas e o FCR de anos anteriores — igual ao Relatório e Contas e ao Excel resumo."
+    "Documentos assinados da assembleia: um único PDF (convocatória, Relatório e Contas, lista de presenças, procurações e ata), anexado uma vez na Aprovação de Contas.",
+    "Esse PDF serve também de ata do Relatório e Contas e do orçamento (Exercícios, Fecho do exercício, Orçamento) — não é preciso anexá-lo outra vez.",
+    "Tesouraria: cartão novo com o saldo de tesouraria do ano e como se chega a ele (receitas do ano + FCR do ano + anos anteriores − despesas)."
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.63",
+      "data": "31/12/2026",
+      "obrigatoria": false,
+      "novidades": [
+        "Movimentos com mais de 2 casas decimais (pagamentos repartidos vindos da migração do Excel) passam a cêntimos, mantendo o total de cada pagamento e o recibo.",
+        "Início: o resultado do ano deixa de contar as quotas e o FCR de anos anteriores — igual ao Relatório e Contas e ao Excel resumo."
+      ]
+    },
     {
       "versao": "26.12.62",
       "data": "30/12/2026",
