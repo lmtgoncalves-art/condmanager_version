@@ -1,15 +1,24 @@
 {
-  "versao": "26.12.65",
+  "versao": "26.12.66",
   "data": "31/12/2026",
   "novidades": [
-    "Quotas: coluna % ajustada e o Estatuto logo a seguir ao condómino.",
-    "Relatório e Contas (todos os modelos): a % e a % ajustada de cada fração no quadro das quotas do ano seguinte.",
-    "Excel resumo: coluna % ajustada na folha Impacto por fração.",
-    "Início: o FCR cobrado passa a ser o FCR recebido no ano, igual ao da Tesouraria.",
-    "Tesouraria: o cartão do saldo diz «(entradas − saídas)»."
+    "Início: Quotas cobradas passa a mostrar as quotas efetivamente recebidas — o mesmo valor das contas correntes, dos relatórios e do Excel.",
+    "Relatórios e Aprovação: a variação do disponível passa a chamar-se «variação no ano», para não se confundir com o saldo de tesouraria."
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.65",
+      "data": "31/12/2026",
+      "obrigatoria": false,
+      "novidades": [
+        "Quotas: coluna % ajustada e o Estatuto logo a seguir ao condómino.",
+        "Relatório e Contas (todos os modelos): a % e a % ajustada de cada fração no quadro das quotas do ano seguinte.",
+        "Excel resumo: coluna % ajustada na folha Impacto por fração.",
+        "Início: o FCR cobrado passa a ser o FCR recebido no ano, igual ao da Tesouraria.",
+        "Tesouraria: o cartão do saldo diz «(entradas − saídas)»."
+      ]
+    },
     {
       "versao": "26.12.64",
       "data": "31/12/2026",
