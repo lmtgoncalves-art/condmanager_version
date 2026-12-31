@@ -1,13 +1,25 @@
 {
-  "versao": "26.12.64",
+  "versao": "26.12.65",
   "data": "31/12/2026",
   "novidades": [
-    "Documentos assinados da assembleia: um único PDF (convocatória, Relatório e Contas, lista de presenças, procurações e ata), anexado uma vez na Aprovação de Contas.",
-    "Esse PDF serve também de ata do Relatório e Contas e do orçamento (Exercícios, Fecho do exercício, Orçamento) — não é preciso anexá-lo outra vez.",
-    "Tesouraria: cartão novo com o saldo de tesouraria do ano e como se chega a ele (receitas do ano + FCR do ano + anos anteriores − despesas)."
+    "Quotas: coluna % ajustada e o Estatuto logo a seguir ao condómino.",
+    "Relatório e Contas (todos os modelos): a % e a % ajustada de cada fração no quadro das quotas do ano seguinte.",
+    "Excel resumo: coluna % ajustada na folha Impacto por fração.",
+    "Início: o FCR cobrado passa a ser o FCR recebido no ano, igual ao da Tesouraria.",
+    "Tesouraria: o cartão do saldo diz «(entradas − saídas)»."
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.64",
+      "data": "31/12/2026",
+      "obrigatoria": false,
+      "novidades": [
+        "Documentos assinados da assembleia: um único PDF (convocatória, Relatório e Contas, lista de presenças, procurações e ata), anexado uma vez na Aprovação de Contas.",
+        "Esse PDF serve também de ata do Relatório e Contas e do orçamento (Exercícios, Fecho do exercício, Orçamento) — não é preciso anexá-lo outra vez.",
+        "Tesouraria: cartão novo com o saldo de tesouraria do ano e como se chega a ele (receitas do ano + FCR do ano + anos anteriores − despesas)."
+      ]
+    },
     {
       "versao": "26.12.63",
       "data": "31/12/2026",
