@@ -1,14 +1,23 @@
 {
-  "versao": "26.12.67",
+  "versao": "26.12.68",
   "data": "31/12/2026",
   "novidades": [
-    "Tesouraria: sai a faixa «Banco a … confere com o banco».",
-    "Excel resumo: os saldos das contas com o saldo a 01/01, o saldo final e a variação no ano.",
-    "Excel resumo: a folha «Impacto por fração» passa a «Quotas AAAA», com a quota e a variação por trimestre e a variação em %.",
-    "Excel resumo: folha nova «Validações», só para conferir o ficheiro (fundo «NÃO IMPRIMIR»)."
+    "Procuração: os títulos das instruções de voto ficam numa só linha.",
+    "Lista de presenças: a coluna «Permilagem» passa a «%»."
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.67",
+      "data": "31/12/2026",
+      "obrigatoria": false,
+      "novidades": [
+        "Tesouraria: sai a faixa «Banco a … confere com o banco».",
+        "Excel resumo: os saldos das contas com o saldo a 01/01, o saldo final e a variação no ano.",
+        "Excel resumo: a folha «Impacto por fração» passa a «Quotas AAAA», com a quota e a variação por trimestre e a variação em %.",
+        "Excel resumo: folha nova «Validações», só para conferir o ficheiro (fundo «NÃO IMPRIMIR»)."
+      ]
+    },
     {
       "versao": "26.12.66",
       "data": "31/12/2026",
