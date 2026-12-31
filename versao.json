@@ -1,13 +1,22 @@
 {
-  "versao": "26.12.69",
+  "versao": "26.12.70",
   "data": "31/12/2026",
   "novidades": [
-    "Excel resumo: a folha do orçamento compara também com o real do ano anterior.",
-    "Excel resumo: no Resumo, os valores ficam todos na última coluna e o título tem a altura das outras folhas.",
-    "Excel resumo: na folha Quotas, as quotas do ano proposto são fórmulas, com o mesmo cálculo da aplicação; «Diferença no ano» passa a «Variação no ano»."
+    "Excel resumo: a folha Quotas tem fórmulas em todas as colunas do ano proposto (% ajustada, quota, quota por trimestre e FCR), com o mesmo cálculo da aplicação.",
+    "Excel resumo: no quadro das receitas, as quotas vêm primeiro, com o subtotal «Total de quotas»."
   ],
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "26.12.69",
+      "data": "31/12/2026",
+      "obrigatoria": false,
+      "novidades": [
+        "Excel resumo: a folha do orçamento compara também com o real do ano anterior.",
+        "Excel resumo: no Resumo, os valores ficam todos na última coluna e o título tem a altura das outras folhas.",
+        "Excel resumo: na folha Quotas, as quotas do ano proposto são fórmulas, com o mesmo cálculo da aplicação; «Diferença no ano» passa a «Variação no ano»."
+      ]
+    },
     {
       "versao": "26.12.68",
       "data": "31/12/2026",
