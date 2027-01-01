@@ -1,9 +1,15 @@
 {
-  "versao": "27.01.2",
+  "versao": "27.01.3",
   "data": "01/01/2027",
-  "novidades": "Excel resumo: a 2.ª linha de cada folha já não repete o nome do condomínio; cabeçalhos das colunas com o ano na 2.ª linha e maiúscula depois do «vs»; «Permilagem» passa a «%» nas Quotas; contas bancárias sem o código; margem direita de 2,5 cm para as rubricas (folhas ao baixo com 2,5 cm dos dois lados).",
+  "novidades": "Ajuda: botão «Manual completo (PDF)». Excel resumo: a 2.ª linha do Resumo diz «Valores a 31 de dezembro de AAAA»; a Execução (%) das despesas fica a vermelho acima de 100 % ou sem orçamento e a verde abaixo; nenhuma folha tem painéis fixos.",
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "27.01.2",
+      "data": "01/01/2027",
+      "obrigatoria": false,
+      "novidades": "Excel resumo: a 2.ª linha de cada folha já não repete o nome do condomínio; cabeçalhos das colunas com o ano na 2.ª linha e maiúscula depois do «vs»; «Permilagem» passa a «%» nas Quotas; contas bancárias sem o código; margem direita de 2,5 cm para as rubricas (folhas ao baixo com 2,5 cm dos dois lados)."
+    },
     {
       "versao": "27.01.1",
       "data": "01/01/2027",
