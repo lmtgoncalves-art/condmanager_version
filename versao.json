@@ -1,14 +1,20 @@
 {
-  "versao": "27.01.1",
+  "versao": "27.01.2",
   "data": "01/01/2027",
-  "novidades": [
-    "Excel resumo: folhas novas «Notas da administração», «Despesas por mês» e «Fundo Comum de Reserva».",
-    "Excel resumo: cabeçalho de impressão com o nome, o NIF, a localidade e o e-mail do condomínio; o Resumo passa a chamar-se «Resumo das contas … e da proposta de orçamento …».",
-    "Excel resumo: variações sem base mostram «–» e a execução sem orçamento mostra «Sem Orç.».",
-    "Aprovação de contas: o relatório da aplicação fica fechado até carregar em «Abrir o relatório»."
-  ],
+  "novidades": "Excel resumo: a 2.ª linha de cada folha já não repete o nome do condomínio; cabeçalhos das colunas com o ano na 2.ª linha e maiúscula depois do «vs»; «Permilagem» passa a «%» nas Quotas; contas bancárias sem o código; margem direita de 2,5 cm para as rubricas (folhas ao baixo com 2,5 cm dos dois lados).",
   "obrigatoria": false,
   "historico": [
+    {
+      "versao": "27.01.1",
+      "data": "01/01/2027",
+      "obrigatoria": false,
+      "novidades": [
+        "Excel resumo: folhas novas «Notas da administração», «Despesas por mês» e «Fundo Comum de Reserva».",
+        "Excel resumo: cabeçalho de impressão com o nome, o NIF, a localidade e o e-mail do condomínio; o Resumo passa a chamar-se «Resumo das contas … e da proposta de orçamento …».",
+        "Excel resumo: variações sem base mostram «–» e a execução sem orçamento mostra «Sem Orç.».",
+        "Aprovação de contas: o relatório da aplicação fica fechado até carregar em «Abrir o relatório»."
+      ]
+    },
     {
       "versao": "26.12.70",
       "data": "31/12/2026",
